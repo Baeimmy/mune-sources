@@ -5,7 +5,7 @@ ANDROID_JAR="$ANDROID_HOME/platforms/android-37.0/android.jar"
 
 rm -rf out
 mkdir -p out dist
-kotlinc api/*.kt src/*.kt -jvm-target 11 -d out
+kotlinc api/*.kt src/*.kt -cp "$ANDROID_JAR" -jvm-target 11 -d out
 
 # Only source classes go in the bundle; the app already has the API.
 mapfile -t classes < <(find out/sources -name '*.class')
@@ -21,7 +21,7 @@ cat > dist/index.json <<JSON
   "file": "sources.jar",
   "sha256": "$sha",
   "sources": [
-    { "id": "fake", "name": "Fake source", "class": "sources.FakeSource" }
+    { "id": "mangadex", "name": "MangaDex", "class": "sources.MangaDex" }
   ]
 }
 JSON
