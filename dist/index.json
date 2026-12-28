@@ -1,9 +1,10 @@
 {
   "apiVersion": 2,
-  "bundleVersion": 3,
+  "bundleVersion": 4,
   "file": "sources.jar",
-  "sha256": "6118b0fbdb628f2c4dc85e4c3bbf9b5faed986836070b15863c0b8765d4deb8b",
+  "sha256": "e24f59c8f7a99d99ee0d16f0a5afdbcb5faf239cc7639a0bcdadd4756006d378",
   "sources": [
-    { "id": "mangadex", "name": "MangaDex", "class": "sources.MangaDex" }
+    { "id": "mangadex", "name": "MangaDex", "class": "sources.MangaDex" },
+    { "id": "mangademon", "name": "Manga Demon", "class": "sources.MangaDemon" }
   ]
 }
