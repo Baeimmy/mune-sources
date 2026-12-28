@@ -1,7 +1,7 @@
 package com.example.core.source
 
 /** Bump on any change to this file: bundles are compiled against it. */
-const val SOURCE_API_VERSION = 1
+const val SOURCE_API_VERSION = 2
 
 data class SourceSeries(
     val url: String,
@@ -12,7 +12,12 @@ data class SourceSeries(
 
 data class SourceSeriesPage(val series: List<SourceSeries>, val hasNextPage: Boolean)
 
-data class SourceChapter(val url: String, val name: String, val number: Float? = null)
+data class SourceChapter(
+    val url: String,
+    val name: String,
+    val number: Float? = null,
+    val scanlator: String? = null
+)
 
 data class SourcePage(val imageUrl: String, val headers: Map<String, String> = emptyMap())
 
