@@ -1,3 +1,5 @@
+// Selectors follow keiyoushi/extensions-source@820900c (src/en/mangademon),
+// Apache License 2.0.
 package sources
 
 import com.example.core.source.Source
