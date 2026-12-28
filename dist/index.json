@@ -1,8 +1,8 @@
 {
-  "apiVersion": 1,
-  "bundleVersion": 1,
+  "apiVersion": 2,
+  "bundleVersion": 2,
   "file": "sources.jar",
-  "sha256": "05050586e6f51cac7b4116157e59f5f6e7d170d10762563886d36e08e853de07",
+  "sha256": "a9f9c0d596b261eb3f4a6e60826f94832629a3ac7785485062043406a7b4e43f",
   "sources": [
     { "id": "fake", "name": "Fake source", "class": "sources.FakeSource" }
   ]
