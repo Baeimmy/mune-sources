@@ -1,9 +1,9 @@
 {
   "apiVersion": 2,
-  "bundleVersion": 2,
+  "bundleVersion": 3,
   "file": "sources.jar",
-  "sha256": "a9f9c0d596b261eb3f4a6e60826f94832629a3ac7785485062043406a7b4e43f",
+  "sha256": "6118b0fbdb628f2c4dc85e4c3bbf9b5faed986836070b15863c0b8765d4deb8b",
   "sources": [
-    { "id": "fake", "name": "Fake source", "class": "sources.FakeSource" }
+    { "id": "mangadex", "name": "MangaDex", "class": "sources.MangaDex" }
   ]
 }
